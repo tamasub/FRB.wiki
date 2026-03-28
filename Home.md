@@ -1,3 +1,5 @@
+[FRB Home](https://qiita.com/tamasub/items/2b6649748e1772b7eec1)
+
 # FRB Wiki
 
 Fishing Rod Benchmark の知識ベース。
